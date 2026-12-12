@@ -1897,7 +1897,7 @@
 					"type": "text",
 					"label": {
 						"type": 0,
-						"text": "Cuentas con caja de medidor para asignar a limpieza"
+						"text": "****Cuentas con caja de medidor para asignar a limpieza"
 					},
 					"editedByRte": false,
 					"bold": true,
