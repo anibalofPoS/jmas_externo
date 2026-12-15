@@ -130,12 +130,11 @@
 			"viewFormats": [
 				{
 					"format": "Custom",
-					"customExpression": "if ($value==null){\r\n   $value='';\r\n}else{ \r\n   $value=utf8_encode(strftime(\"%a %d-%b-%Y\", strtotime($value)));\r\n}"
+					"customExpression": "\r\nif ($value==null){\r\n   $value='';\r\n}else{ \r\n   $value=utf8_encode(strftime(\"%a %d-%b-%Y\", strtotime($value)));\r\n}"
 				}
 			],
 			"editFormats": [
 				{
-					"format": "Date",
 					"dateEditType": 11
 				}
 			],
@@ -1910,7 +1909,8 @@
 				},
 				"simple_grid_field15": {
 					"type": "grid_field_label",
-					"field": "hr_limpio"
+					"field": "hr_limpio",
+					"showFilter": true
 				},
 				"simple_grid_field7": {
 					"field": "fotoa",

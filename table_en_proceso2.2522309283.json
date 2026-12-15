@@ -1,5 +1,5 @@
 {
-	"sql": "SELECT\r\n\tlimpiador,\r\n\tdate_format(fecha_limpio,'%Y-%m-%d') as fecha_limpio,\r\n\tcount(*) as cantidad\r\nFROM\r\n\ten_proceso\r\nWHERE\r\n    status='Limpio'\r\ngroup by \r\n    limpiador,date_format(fecha_limpio,'%Y-%m-%d')\r\nDESC",
+	"sql": "SELECT\r\n\tlimpiador,\r\n\tfecha_limpio,\r\n\tcount(*) as cantidad\r\nFROM\r\n\ten_proceso\r\nWHERE\r\n    status='Limpio'\r\ngroup by \r\n    limpiador,date_format(fecha_limpio,'%Y-%m-%d')\r\nDESC",
 	"type": 1,
 	"connId": "conn",
 	"originalTable": "en_proceso",
@@ -35,10 +35,10 @@
 		},
 		{
 			"name": "fecha_limpio",
-			"sqlExpression": "date_format(fecha_limpio,'%Y-%m-%d')",
+			"sqlExpression": "fecha_limpio",
 			"index": 2,
 			"strField": "fecha_limpio",
-			"type": 200,
+			"type": 135,
 			"viewFormats": [
 				{
 					"format": "Custom",
@@ -47,14 +47,13 @@
 			],
 			"editFormats": [
 				{
-					"format": "Date",
 					"dateEditType": 11
 				}
 			],
 			"label": {
 				"Spanish": "Fecha de<br>limpieza"
 			},
-			"tableName": ""
+			"tableName": "en_proceso"
 		},
 		{
 			"name": "cantidad",
